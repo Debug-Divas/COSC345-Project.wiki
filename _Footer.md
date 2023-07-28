@@ -1,1 +1,2 @@
-https://docs.google.com/document/d/12_4tv4SVRVDKFeyU07cdMIDwW_ffALh9hNAoPMidzZU/view
+
+[Assignment 1 - Report.pdf](https://github.com/Debug-Divas/COSC345-Project/files/12189535/Assignment.1.-.Report.pdf)
